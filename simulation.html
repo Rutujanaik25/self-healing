@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Simulation | Self-Healing System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="simulation.css">
+</head>
+<body>
+
+<!-- ================= NAV BAR ================= -->
+<nav class="navbar">
+  <div class="logo">🔁 Self-Healing</div>
+  <ul class="nav-links">
+     <a href="login.html">Login</a>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="introduction.html">Introduction</a></li>
+    <li><a href="how-it-works.html">How It Works</a></li>
+    <li><a href="simulation.html" class="active">Live Simulation</a></li>
+    <li><a href="applications.html">Applications</a></li>
+  </ul>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <h1>Live Self-Healing System Simulation</h1>
+  <p>Automatic detection, diagnosis and recovery in action</p>
+</header>
+
+<!-- ================= DASHBOARD ================= -->
+<section class="dashboard">
+
+  <div class="status-card health">
+    <h3>System Health</h3>
+    <span id="health">100%</span>
+  </div>
+
+  <div class="status-card error">
+    <h3>Active Errors</h3>
+    <span id="errors">0</span>
+  </div>
+
+  <div class="status-card recovery">
+    <h3>Recoveries</h3>
+    <span id="recoveries">0</span>
+  </div>
+
+</section>
+
+<!-- ================= CONTROLS ================= -->
+<section class="controls">
+  <button class="btn start" onclick="startSystem()">Start System</button>
+  <button class="btn reset" onclick="resetSystem()">Reset</button>
+</section>
+
+<!-- ================= ERROR INJECTION ================= -->
+<section class="errors">
+  <h2>Inject Failures</h2>
+  <button onclick="injectError('Database Failure')">Database Failure</button>
+  <button onclick="injectError('Network Timeout')">Network Timeout</button>
+  <button onclick="injectError('Memory Leak')">Memory Leak</button>
+  <button onclick="injectError('Service Crash')">Service Crash</button>
+</section>
+
+<!-- ================= LOGS ================= -->
+<section class="logs-section">
+  <h2>System Logs</h2>
+  <div id="logs" class="logs"></div>
+</section>
+
+<!-- ================= LOG SUMMARY ================= -->
+<section class="logs-section">
+  <h2>Log Summary</h2>
+  <div id="logSummary" class="logs"></div>
+</section>
+
+<script src="simulation.js"></script>
+<script src="auth.js"></script>
+<script src="login.js"></script>
+</body>
+</html>
